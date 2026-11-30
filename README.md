@@ -474,7 +474,7 @@ MindMirror/
 │   │   ├── scoring.ts         # Deterministic, transparent scoring
 │   │   ├── dimensions.ts      # What each letter means
 │   │   ├── ui.ts              # Result-page strings and research sources
-│   │   └── profiles/          # 16 written profiles each in en / fr / ar
+│   │   └── profiles/          # 16 written profiles, each in en / fr / ar
 │   ├── providers/             # Auth and data providers
 │   ├── screens/               # Landing, auth, dashboard, tests, results, analytics, profile
 │   ├── constants.ts           # Trait quiz definitions
