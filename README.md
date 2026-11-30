@@ -11,7 +11,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-Auth_%2B_Firestore-FFCA28?logo=firebase&logoColor=black)
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR_%7C_AR-7C3AED)
 [![CI](https://github.com/ranimedogaz1234-dot/MindMirror/actions/workflows/ci.yml/badge.svg)](https://github.com/ranimedogaz1234-dot/MindMirror/actions/workflows/ci.yml)
-![Tests](https://img.shields.io/badge/automated_tests-49_passing-22C55E)
+![Tests](https://img.shields.io/badge/automated_tests-78_passing-22C55E)
 ![License](https://img.shields.io/badge/license-All_rights_reserved-lightgrey)
 
 **🌐 [Live Demo — Try MindMirror](https://mindmirror-01.web.app)**
