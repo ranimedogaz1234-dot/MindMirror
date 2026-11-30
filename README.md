@@ -353,9 +353,9 @@ The rules in [`firestore.rules`](firestore.rules) enforce the following:
 **Verification status**
 
 - ✅ **Emulator:** 49/49 rule tests pass, covering ownership, cross-user reads and writes, field validation, email verification, Google accounts and default deny.
-- ⏳ **Stricter rules (November 21, 2026):** not yet deployed. Deploy them with `npx firebase deploy --only firestore --project mindmirror-01` (rules and indexes).
 - ✅ **Deployed:** the rules were compiled and released to the Firebase project `mindmirror-01` on 17 November 2026.
 - ✅ **Live, signed out:** unauthenticated reads and writes against the production database (`users`, `results`) are rejected with HTTP 403.
+- ⏳ **Stricter rules (21 November 2026):** not yet deployed. Deploy them with `npx firebase deploy --only firestore --project mindmirror-01` (rules and indexes).
 - ⏳ **Live, signed in:** profile creation, result saving and cross-user isolation have **not yet been re-checked against production with a signed-in test account**. They are verified against the identical rules on the emulator, but an end-to-end production check is still pending.
 
 ---
