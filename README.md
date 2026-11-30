@@ -26,7 +26,7 @@
 
 - [Overview](#overview)
 - [Screenshots](#screenshots)
-- [Why MindMirror Is Different](#why-mindmirror-is-different)
+- [Why MindMirror is different](#why-mindmirror-is-different)
 - [Personality assessment methodology](#personality-assessment-methodology)
 - [Research and references](#research-and-references)
 - [Technology stack](#technology-stack)
@@ -93,7 +93,7 @@ All screenshots were captured from the running application at a consistent 1440 
 
 ---
 
-## Why MindMirror Is Different
+## Why MindMirror is different
 
 ### A. Just 20 questions
 
