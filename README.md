@@ -290,6 +290,7 @@ MindMirror cites two kinds of sources: **type theory** (where the model comes fr
 | Notifications | [react-hot-toast](https://react-hot-toast.com/) |
 | Authentication | [Firebase Authentication](https://firebase.google.com/docs/auth) (Google, email/password) |
 | Database | [Cloud Firestore](https://firebase.google.com/docs/firestore) |
+| Hosting | [Firebase Hosting](https://firebase.google.com/docs/hosting) |
 | Security testing | [`@firebase/rules-unit-testing`](https://www.npmjs.com/package/@firebase/rules-unit-testing) + the Firestore emulator |
 
 ---
