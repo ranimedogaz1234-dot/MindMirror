@@ -390,7 +390,7 @@ npm run dev            # http://localhost:3000
 | `npm run lint` | Type-check with `tsc --noEmit` |
 | `npm run test:mbti` | Run the personality scoring and content tests |
 | `npm run test:rules` | Run the Firestore security-rule tests on the emulator |
-| `npm test` | Run everything above in sequence |
+| `npm test` | Run the type-check, personality tests and security-rule tests in sequence |
 
 **Running against local emulators** (no real Firebase data is touched):
 
