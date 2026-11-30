@@ -483,7 +483,7 @@ MindMirror/
 │   ├── mbti.test.mjs          # 29 scoring and content tests
 │   └── firestore.rules.test.mjs  # 20 security-rule tests
 ├── firestore.rules            # Default-deny, per-user Firestore rules
-├── firebase.json              # Rules path and emulator ports
+├── firebase.json              # Hosting, security headers, rules path and emulator ports
 ├── firebase-applet-config.json   # Public Firebase web config
 └── firebase-blueprint.json    # Data-model reference
 ```
