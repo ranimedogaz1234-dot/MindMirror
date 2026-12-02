@@ -388,6 +388,7 @@ npm run dev            # http://localhost:3000
 | `npm run dev` | Start the development server on port 3000 |
 | `npm run build` | Create a production build in `dist/` |
 | `npm run preview` | Serve the production build locally |
+| `npm run clean` | Delete the `dist/` build output |
 | `npm run lint` | Type-check with `tsc --noEmit` |
 | `npm run test:mbti` | Run the personality scoring and content tests |
 | `npm run test:rules` | Run the Firestore security-rule tests on the emulator |
@@ -465,11 +466,12 @@ All four checks run automatically on every push and pull request through [GitHub
 
 ```text
 MindMirror/
+├── .github/workflows/ci.yml   # Type-check, tests and build on every push and pull request
 ├── docs/screenshots/          # Screenshots used in this README
 ├── src/
 │   ├── components/            # Layout shell, navigation, logo, modal shell, trait card
 │   ├── i18n/                  # Language provider (EN / FR / AR, RTL, persistence)
-│   ├── lib/                   # Firebase setup, hash router, helpers
+│   ├── lib/                   # Firebase setup, hash router, email-verification check, helpers
 │   ├── mbti/
 │   │   ├── items.ts           # The 20 original statements, in 3 languages
 │   │   ├── scoring.ts         # Deterministic, transparent scoring
@@ -483,6 +485,7 @@ MindMirror/
 ├── test/
 │   ├── mbti.test.mjs          # 29 scoring and content tests
 │   └── firestore.rules.test.mjs  # 49 security-rule tests
+├── firestore.indexes.json     # Composite indexes for the dashboard and analytics queries
 ├── firestore.rules            # Default-deny, per-user Firestore rules
 ├── firebase.json              # Hosting, security headers, rules path and emulator ports
 ├── firebase-applet-config.json   # Public Firebase web config
