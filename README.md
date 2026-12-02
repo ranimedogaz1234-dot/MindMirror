@@ -231,7 +231,7 @@ The model behind MindMirror follows the four preference pairs described in Jungi
 | T / F | How do you reach decisions? | Thinking · Feeling |
 | J / P | How do you deal with the outer world? | Judging · Perceiving |
 
-**Scoring, step by step**
+### Scoring, step by step
 
 1. Each of the 20 statements is keyed to one pole. There are 5 statements per dimension.
 2. Each answer splits a fixed **3 points** between the two poles of its dimension:
@@ -257,7 +257,7 @@ The statements are **original to MindMirror**. They are not items from the publi
 
 MindMirror cites two kinds of sources: **type theory** (where the model comes from) and **independent peer-reviewed research** (how that model holds up). All of them are linked from the results page.
 
-**Type theory**
+### Type theory
 
 | Source | How it informs MindMirror |
 |---|---|
@@ -265,7 +265,7 @@ MindMirror cites two kinds of sources: **type theory** (where the model comes fr
 | [The Myers & Briggs Foundation — The 16 personality types](https://www.myersbriggs.org/my-mbti-personality-type/the-16-mbti-personality-types/) | The 16 type combinations that the profiles cover |
 | [The Myers-Briggs Company — MBTI facts](https://www.themyersbriggs.com/en-us/support/mbti-facts) | The publisher's own account of what the instrument does and does not claim, which shaped MindMirror's cautious wording |
 
-**Independent research**
+### Independent research
 
 | Source | How it informs MindMirror |
 |---|---|
@@ -351,7 +351,7 @@ The rules in [`firestore.rules`](firestore.rules) enforce the following:
 | Server timestamps | Writes must use `request.time` |
 | Undeclared collections | Denied entirely |
 
-**Verification status**
+### Verification status
 
 - ✅ **Emulator:** 49/49 rule tests pass, covering ownership, cross-user reads and writes, field validation, email verification, Google accounts and default deny.
 - ✅ **Deployed:** the rules were compiled and released to the Firebase project `mindmirror-01` on 17 November 2026.
@@ -493,12 +493,14 @@ MindMirror/
 
 ## Privacy and scientific limitations
 
-**Privacy**
+### Privacy
+
 - Results, mood entries and profiles are tied to your account and are readable only by you, as enforced by the security rules.
 - The app has no analytics trackers or advertising code of its own.
 - Your language preference is stored locally in your browser and with your profile.
 
-**Scientific limitations**
+### Scientific limitations
+
 - The 20-statement questionnaire is **custom and unvalidated**. Its reliability and validity have not been measured.
 - Preference percentages describe **how consistently you answered**, not how much of a trait you "have".
 - Four-letter types are a framework for reflection. Peer-reviewed research has questioned how stable type categories are over time and how well they predict outcomes, and many researchers prefer continuous trait models such as the Big Five.
