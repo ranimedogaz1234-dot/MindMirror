@@ -466,6 +466,7 @@ All four checks run automatically on every push and pull request through [GitHub
 
 ```text
 MindMirror/
+├── .github/workflows/ci.yml   # Type-check, tests and build on every push and pull request
 ├── docs/screenshots/          # Screenshots used in this README
 ├── src/
 │   ├── components/            # Layout shell, navigation, logo, modal shell, trait card
@@ -484,6 +485,7 @@ MindMirror/
 ├── test/
 │   ├── mbti.test.mjs          # 29 scoring and content tests
 │   └── firestore.rules.test.mjs  # 49 security-rule tests
+├── firestore.indexes.json     # Composite indexes for the dashboard and analytics queries
 ├── firestore.rules            # Default-deny, per-user Firestore rules
 ├── firebase.json              # Hosting, security headers, rules path and emulator ports
 ├── firebase-applet-config.json   # Public Firebase web config
