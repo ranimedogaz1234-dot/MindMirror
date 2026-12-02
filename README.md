@@ -470,7 +470,7 @@ MindMirror/
 ├── src/
 │   ├── components/            # Layout shell, navigation, logo, modal shell, trait card
 │   ├── i18n/                  # Language provider (EN / FR / AR, RTL, persistence)
-│   ├── lib/                   # Firebase setup, hash router, helpers
+│   ├── lib/                   # Firebase setup, hash router, email-verification check, helpers
 │   ├── mbti/
 │   │   ├── items.ts           # The 20 original statements, in 3 languages
 │   │   ├── scoring.ts         # Deterministic, transparent scoring
