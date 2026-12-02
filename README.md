@@ -388,6 +388,7 @@ npm run dev            # http://localhost:3000
 | `npm run dev` | Start the development server on port 3000 |
 | `npm run build` | Create a production build in `dist/` |
 | `npm run preview` | Serve the production build locally |
+| `npm run clean` | Delete the `dist/` build output |
 | `npm run lint` | Type-check with `tsc --noEmit` |
 | `npm run test:mbti` | Run the personality scoring and content tests |
 | `npm run test:rules` | Run the Firestore security-rule tests on the emulator |
