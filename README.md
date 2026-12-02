@@ -282,7 +282,7 @@ MindMirror cites two kinds of sources: **type theory** (where the model comes fr
 | Layer | Technology |
 |---|---|
 | UI framework | [React 19](https://react.dev/) + [TypeScript 5.8](https://www.typescriptlang.org/) |
-| Build tool | [Vite 6](https://vitejs.dev/) |
+| Build tool | [Vite 6](https://vite.dev/) |
 | Styling | [Tailwind CSS 4](https://tailwindcss.com/) |
 | Animation | [Motion 12](https://motion.dev/) |
 | Charts | [Recharts 3](https://recharts.org/) |
