@@ -284,8 +284,8 @@ MindMirror cites two kinds of sources: **type theory** (where the model comes fr
 | UI framework | [React 19](https://react.dev/) + [TypeScript 5.8](https://www.typescriptlang.org/) |
 | Build tool | [Vite 6](https://vitejs.dev/) |
 | Styling | [Tailwind CSS 4](https://tailwindcss.com/) |
-| Animation | [Motion](https://motion.dev/) |
-| Charts | [Recharts](https://recharts.org/) |
+| Animation | [Motion 12](https://motion.dev/) |
+| Charts | [Recharts 3](https://recharts.org/) |
 | Icons | [lucide-react](https://lucide.dev/) |
 | Notifications | [react-hot-toast](https://react-hot-toast.com/) |
 | Authentication | [Firebase Authentication](https://firebase.google.com/docs/auth) (Google, email/password) |
