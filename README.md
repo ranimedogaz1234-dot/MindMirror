@@ -374,7 +374,7 @@ The rules in [`firestore.rules`](firestore.rules) enforce the following:
 
 ## Getting started
 
-**Prerequisites:** Node.js 24 LTS (recommended; see [`.nvmrc`](.nvmrc)) and npm. The Firebase CLI used for emulators and deployment supports Node.js 20, 22 and 24. To run the security-rule tests you also need Java 11 or later (for the Firestore emulator).
+**Prerequisites:** Node.js 24 LTS (recommended; see [`.nvmrc`](.nvmrc)) and npm. To run the security-rule tests you also need Java 25 or later: the Firebase CLI (`firebase-tools` 16) does not start the Firestore emulator on older versions.
 
 ```bash
 git clone https://github.com/ranimedogaz1234-dot/MindMirror.git
