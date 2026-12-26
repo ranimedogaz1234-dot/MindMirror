@@ -436,7 +436,7 @@ $ npm run lint           → no TypeScript errors
 $ npm run build          → ✓ built
 ```
 
-All four checks run automatically on every push and pull request through [GitHub Actions](.github/workflows/ci.yml). The rules tests use a `demo-` project id, so the Firestore emulator runs fully offline and CI needs no Firebase credentials.
+All four checks, plus an `npm audit` of the production dependencies, run automatically on every pull request and every push to `main` through [GitHub Actions](.github/workflows/ci.yml). The rules tests use a `demo-` project id, so the Firestore emulator runs fully offline and CI needs no Firebase credentials.
 
 **Personality tests (29)** cover:
 - item structure and translations
