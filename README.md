@@ -374,7 +374,7 @@ The rules in [`firestore.rules`](firestore.rules) enforce the following:
 
 ## Getting started
 
-**Prerequisites:** Node.js 24 LTS (recommended; see [`.nvmrc`](.nvmrc)) and npm. The Firebase CLI used for emulators and deployment supports Node.js 20, 22 and 24. To run the security-rule tests you also need Java 11 or later (for the Firestore emulator).
+**Prerequisites:** Node.js 24 LTS (recommended; see [`.nvmrc`](.nvmrc)) and npm. To run the security-rule tests you also need Java 25 or later: the Firebase CLI (`firebase-tools` 16) does not start the Firestore emulator on older versions.
 
 ```bash
 git clone https://github.com/ranimedogaz1234-dot/MindMirror.git
@@ -436,7 +436,7 @@ $ npm run lint           → no TypeScript errors
 $ npm run build          → ✓ built
 ```
 
-All four checks run automatically on every push and pull request through [GitHub Actions](.github/workflows/ci.yml). The rules tests use a `demo-` project id, so the Firestore emulator runs fully offline and CI needs no Firebase credentials.
+All four checks, plus an `npm audit` of the production dependencies, run automatically on every pull request and every push to `main` through [GitHub Actions](.github/workflows/ci.yml). The rules tests use a `demo-` project id, so the Firestore emulator runs fully offline and CI needs no Firebase credentials.
 
 **Personality tests (29)** cover:
 - item structure and translations
